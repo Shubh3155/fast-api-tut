@@ -1,0 +1,47 @@
+{"P001":{
+    "name": "Rohit Sharma",
+    "city": "Delhi",
+    "age": 45,
+    "gender": "Male",
+    "height": 165,
+    "weight": 75,
+    "bmi": 27.5
+  },
+"P002" :{
+    "name": "Anjali Verma",
+    "city": "Mumbai",
+    "age": 32,
+    "gender": "Female",
+    "height": 158,
+    "weight": 60,
+    "bmi": 24.0
+  },
+  "P003":{
+    "name": "Sanjay Patel",
+    "city": "Ahmedabad",
+    "age": 50,
+    "gender": "Male",
+    "height": 170,
+    "weight": 82,
+    "bmi": 28.4
+  },
+  "P004":{
+    "name": "Priya Singh",
+    "city": "Bengaluru",
+    "age": 29,
+    "gender": "Female",
+    "height": 160,
+    "weight": 55,
+    "bmi": 21.5
+  },
+  "P005":{
+    "name": "Amit Kumar",
+    "city": "Kolkata",
+    "age": 38,
+    "gender": "Male",
+    "height": 172,
+    "weight": 90,
+    "bmi": 30.4
+  }
+}
+
